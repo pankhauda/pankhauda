@@ -4,24 +4,13 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2DD4BF&background=00000000&center=true&vCenter=true&width=900&height=60&lines=Full+Stack+Developer+%26+ML+Engineer;I+build+the+interface%2C+the+model+behind+it%2C+and+the+system+that+runs+them." alt="Full Stack Developer and ML Engineer. I build the interface, the model behind it, and the system that runs them."/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2DD4BF&center=true&vCenter=true&width=600&height=50&lines=Full+Stack+Developer+%26+ML+Engineer" alt="Full Stack Developer and ML Engineer"/>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-pankhauda-161b22?style=for-the-badge&logo=github&logoColor=2dd4bf&labelColor=0d1117)](https://github.com/pankhauda)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-pankhudi--raina-161b22?style=for-the-badge&logo=linkedin&logoColor=2dd4bf&labelColor=0d1117)](https://linkedin.com/in/pankhudi-raina)
-[![Email](https://img.shields.io/badge/Email-Contact-161b22?style=for-the-badge&logo=gmail&logoColor=2dd4bf&labelColor=0d1117)](mailto:pankhudiraina1711@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=pankhauda&show_icons=true&theme=transparent&hide_border=true&title_color=2dd4bf&icon_color=e3b341&text_color=c9d1d9" alt="GitHub stats" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pankhauda&layout=compact&theme=transparent&hide_border=true&title_color=2dd4bf&text_color=c9d1d9" alt="Top languages" height="170"/>
-
-<img src="https://streak-stats.demolab.com?user=pankhauda&theme=transparent&hide_border=true&ring=2dd4bf&fire=e3b341&currStreakLabel=2dd4bf" alt="GitHub streak" width="100%"/>
+[![GitHub](https://img.shields.io/badge/GitHub-pankhauda-161b22?style=flat-square&logo=github&logoColor=2dd4bf&labelColor=0d1117)](https://github.com/pankhauda)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-pankhudi--raina-161b22?style=flat-square&logo=linkedin&logoColor=2dd4bf&labelColor=0d1117)](https://linkedin.com/in/pankhudi-raina)
+[![Email](https://img.shields.io/badge/Email-Contact-161b22?style=flat-square&logo=gmail&logoColor=2dd4bf&labelColor=0d1117)](mailto:pankhudiraina1711@gmail.com)
 
 </div>
 
